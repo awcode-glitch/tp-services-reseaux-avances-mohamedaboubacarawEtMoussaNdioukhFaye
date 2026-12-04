@@ -2,8 +2,7 @@
 
 **ESP / UCAD — L3 GLSIA — 2026-2027** · Encadrant : Dr. GUEYE
 
-Réalisé par **Mohamed Aboubacar AW** et **Mamadou DIA**.
-
-| TP | Rapport |
-|---|---|
-| Mise en place du protocole SSH | [TP_SSH/README.md](TP_SSH/README.md) |
+| TP | Réalisé par | Rapport |
+|---|---|---|
+| Mise en place du protocole SSH | Mohamed Aboubacar AW et Mamadou DIA | [TP_SSH/README.md](TP_SSH/README.md) |
+| Configuration et utilisation de RDP | Mouhamed AW et Moussa Ndioukh FAYE | [TP_RDP/README.md](TP_RDP/README.md) |
