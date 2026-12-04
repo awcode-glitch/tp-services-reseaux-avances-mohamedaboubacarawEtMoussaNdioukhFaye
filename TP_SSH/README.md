@@ -25,7 +25,7 @@
 
 | Réalisé par | Sous la direction de | Année universitaire | Date |
 |:---:|:---:|:---:|:---:|
-| **Mohamed Aboubacar AW**<br>**Mamadou DIA** | **Dr. GUEYE** | 2026 – 2027 | 19 novembre 2026 |
+| **Mohamed Aboubacar AW**<br>**Moussa Ndioukh Faye** | **Dr. GUEYE** | 2026 – 2027 | 19 novembre 2026 |
 
 </div>
 
