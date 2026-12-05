@@ -29,11 +29,7 @@
 
 </div>
 
----
 
-Version PDF du rapport : [rapport_reseau_MohamedAboubacarAw_ET_MamadouDIA.pdf](rapport_reseau_MohamedAboubacarAw_ET_MamadouDIA.pdf)
-
----
 
 ## Sommaire
 
@@ -50,14 +46,14 @@ Version PDF du rapport : [rapport_reseau_MohamedAboubacarAw_ET_MamadouDIA.pdf](r
 
 ## Note préliminaire : organisation du travail en binôme
 
-Ce TP est prévu pour être réalisé en binôme, avec des machines reliées entre elles sur un même réseau. Les deux membres du binôme, Mohamed Aboubacar Aw et Mamadou Dia, n'habitent pas ensemble et ne sont donc pas sur le même réseau local : il n'était pas possible de connecter nos machines l'une à l'autre.
+Ce TP est prévu pour être réalisé en binôme, avec des machines reliées entre elles sur un même réseau. Les deux membres du binôme, Mohamed Aboubacar Aw et Moussa Ndioukh Faye, n'habitent pas ensemble et ne sont donc pas sur le même réseau local : il n'était pas possible de connecter nos machines l'une à l'autre.
 
 Nous avons donc procédé de la manière suivante :
 
 - Chacun a réalisé l'ensemble du TP de son côté, sur son propre environnement (une machine virtuelle Ubuntu et un poste Windows), en exécutant lui-même toutes les commandes et tous les tests demandés.
 - Nous avons travaillé en même temps, en visioconférence sur Meet. Lorsque l'un de nous rencontrait une difficulté, l'autre l'aidait à la résoudre, et nous avons comparé nos résultats à chaque étape.
 - Pour remplacer la seconde machine Linux, chacun a cloné sa machine virtuelle et l'a utilisée comme client Linux.
-- Les captures d'écran et les adresses IP présentées dans ce rapport proviennent de l'environnement de Mohamed Aboubacar Aw. Les adresses de Mamadou Dia sont différentes, mais les étapes, les commandes et les résultats sont identiques.
+- Les captures d'écran et les adresses IP présentées dans ce rapport proviennent de l'environnement de Mohamed Aboubacar Aw. Les adresses de Moussa Ndioukh Faye sont différentes, mais les étapes, les commandes et les résultats sont identiques.
 
 ---
 
