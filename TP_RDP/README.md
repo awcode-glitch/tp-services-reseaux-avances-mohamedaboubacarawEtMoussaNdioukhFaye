@@ -24,7 +24,7 @@
 
 | Réalisé par | Sous la direction de | Année universitaire |
 |:---:|:---:|:---:|
-| **Mouhamed AW**<br>**Moussa Ndioukh FAYE** | **Dr. GUEYE** | 2026 – 2027 |
+| **Mohamed Aboubacar AW**<br>**Moussa Ndioukh FAYE** | **Dr. GUEYE** | 2026 – 2027 |
 
 </div>
 
