@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **Module** | Services Réseaux Avancés ] |
-| **Binôme** | [Mohamed Aboubacar AW et Moussa Ndioukh FAYE] |
+| **Module** | Services Réseaux Avancés  |
+| **Binôme** | Mohamed Aboubacar AW et Moussa Ndioukh FAYE |
 | **Groupe** | groupe50 (domaine `groupe50.lab`, réseau `192.168.50.0/24`) |
 | **Date** | Décembre 2026 |
 
